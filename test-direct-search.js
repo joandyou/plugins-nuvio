@@ -11,13 +11,15 @@ function http2Fetch(url, options = {}) {
 
         const headers = {
             ":method": options.method || "GET",
-            ":path": path,
-            "user-agent": options.headers?.["User-Agent"] || "Mozilla/5.0",
-            "referer": options.headers?.["Referer"] || "",
-            "origin": options.headers?.["Origin"] || "",
-            "accept": options.headers?.["Accept"] || "*/*",
-            "content-type": options.headers?.["Content-Type"] || "application/json"
+            ":path": path
         };
+        if (options.headers) {
+            for (const [k, v] of Object.entries(options.headers)) {
+                if (v !== undefined && v !== null) {
+                    headers[k.toLowerCase()] = String(v);
+                }
+            }
+        }
 
         const req = client.request(headers);
         let body = "";
