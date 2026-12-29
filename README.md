@@ -41,7 +41,7 @@ Trong kiến trúc của **Nuvio**:
 2. Vào **Settings** (Cài đặt) $\rightarrow$ **Plugins** (hoặc **Local Scrapers**) $\rightarrow$ **Add Repository**.
 3. Dán link file `manifest.json`:
    ```text
-   https://jstremio.joandyou.cc/plugins/plugins-nuvio/manifest.json
+   [https://jstremio.joandyou.cc/plugins/plugins-nuvio/manifest.json](https://raw.githubusercontent.com/joandyou/plugins-nuvio/refs/heads/main/manifest.json)
    ```
 4. Bật các Provider mong muốn:
    - **Phim NguonC**: Kho phim NguonC phong phú (Vietsub / Thuyết minh), bóc tách StreamC bootstrap trực tiếp tại Client.
